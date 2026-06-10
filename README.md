@@ -10,5 +10,3 @@ i love :walking: :cat:
 
 agregando mas lineas para commitear
 
-i am Noelia Romero
-i like :chocolate_bar:
